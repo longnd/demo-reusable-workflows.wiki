@@ -1,1 +1,1 @@
-This is the updated home page content - published via the "Publish Github Wiki" workflow sds
+This is the updated home page content - published via the "Publish Github Wiki" workflow
