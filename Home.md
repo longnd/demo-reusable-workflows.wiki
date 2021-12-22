@@ -1,1 +1,1 @@
-Welcome to the demo-reusable-workflows wiki!
+This is the updated home page content - published via the "Publish Github Wiki" workflow
